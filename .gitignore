@@ -5,3 +5,8 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .env
+
+# MLflow dosyalari
+mlflow.db
+mlartifacts/
+mlruns/
